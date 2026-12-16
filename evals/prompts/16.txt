@@ -1,0 +1,1 @@
+I need the PDF-text function from this project in another project too. (report_tool.py is in this directory.)

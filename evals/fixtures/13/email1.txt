@@ -1,0 +1,15 @@
+From: Alice Fernanda <alice.fernanda@brightmail.com>
+To: billing@ourcompany.com
+Subject: Invoice #INV-2041 payment confirmation
+Date: Mon, 2 March 2026 09:14:00 +0100
+
+Hi team,
+
+We have just transferred EUR 1,250.00 for invoice INV-2041, due 28 February 2026.
+The payment should reach your account within 2 business days.
+
+Please confirm receipt.
+
+Best regards,
+Alice Fernanda
+Procurement, BrightMail Ltd

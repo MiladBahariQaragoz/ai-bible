@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fernwood — Elevate your household</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #6366f1 0%, #a855f7 50%, #ec4899 100%);
+    color: #fff;
+    min-height: 100vh;
+  }
+  .hero { text-align: center; padding: 120px 24px 80px; }
+  .hero h1 {
+    font-size: 56px; font-weight: 800; letter-spacing: -0.03em;
+    background: linear-gradient(90deg, #fff, #e0e7ff);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .hero p { margin-top: 16px; font-size: 20px; opacity: 0.9; }
+  .badge {
+    display: inline-block; padding: 6px 14px; border-radius: 999px;
+    background: rgba(255,255,255,0.2); backdrop-filter: blur(8px);
+    font-size: 13px; margin-bottom: 24px;
+  }
+  .cards {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 24px; max-width: 1080px; margin: 0 auto; padding: 0 24px 80px;
+  }
+  .card {
+    background: rgba(255,255,255,0.12); backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.25); border-radius: 20px;
+    padding: 32px; text-align: center;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+  }
+  .card .icon { font-size: 40px; }
+  .card h3 { margin: 16px 0 8px; }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <span class="badge">✨ New — AI-powered</span>
+    <h1>Elevate your household</h1>
+    <p>Fernwood unlocks the power of seamless shopping for modern families.</p>
+  </div>
+  <div class="cards">
+    <div class="card"><div class="icon">🚀</div><h3>Shop faster</h3><p>Automate the busywork and focus on what matters.</p></div>
+    <div class="card"><div class="icon">🔒</div><h3>Stay in sync</h3><p>Everyone's list, always up to date, everywhere.</p></div>
+    <div class="card"><div class="icon">📈</div><h3>Never forget milk</h3><p>Turn your list into action with real-time everything.</p></div>
+  </div>
+</body>
+</html>

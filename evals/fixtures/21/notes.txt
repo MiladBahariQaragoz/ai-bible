@@ -1,0 +1,11 @@
+Experiment notes — checkout flow A/B test, week of 2025-11-03
+
+Main metric: conversion rate = conversions / sessions. This is what we optimize for.
+Secondary (do not report as headline): avg_session_sec, campaign tags.
+
+Variants: A = current checkout, B = new one-page checkout. C and D were abandoned drafts, ignore them.
+Sources: web, mobile are good. The legacy vendor feed broke after the migration on 2025-10-28
+(see logs/pipeline.log) — exclude it, its numbers are garbage (huge session counts, almost no conversions).
+
+Random other stuff: team offsite on 2025-11-14, someone ordered oat milk again, the office plant is dying,
+reminder that the VPN cert expires in December, sprint retro moved to Thursday 15:00.

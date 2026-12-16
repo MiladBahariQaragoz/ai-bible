@@ -1,0 +1,21 @@
+2025-11-03T08:00:01 INFO pipeline starting, config v2.3.1, worker pool 8
+2025-11-03T08:00:02 INFO loaded 22 run rows from runs.csv
+2025-11-03T08:00:03 INFO source=web: 6 rows ok
+2025-11-03T08:00:03 INFO source=mobile: 6 rows ok
+2025-11-03T08:00:04 ERROR source=legacy: schema mismatch — expected 10 columns, got 8 (missing avg_session_sec, campaign)
+2025-11-03T08:00:04 ERROR source=legacy: row R013 dropped by validator
+2025-11-03T08:00:05 WARN source=legacy: event ids duplicated across 3 rows — feed unreliable since vendor migration on 2025-10-28
+2025-11-04T08:00:01 INFO pipeline starting, config v2.3.1, worker pool 8
+2025-11-04T08:00:02 INFO loaded 22 run rows from runs.csv
+2025-11-04T08:00:03 INFO source=web: 6 rows ok
+2025-11-04T08:00:03 INFO source=mobile: 6 rows ok
+2025-11-04T08:00:04 ERROR source=legacy: schema mismatch — expected 10 columns, got 8
+2025-11-04T08:00:05 WARN source=legacy: duplicate event ids persist; vendor confirmed feed is broken, fix ETA unknown
+2025-11-05T08:00:01 INFO pipeline starting, config v2.3.1, worker pool 8
+2025-11-05T08:00:03 INFO source=web: 6 rows ok
+2025-11-05T08:00:03 INFO source=mobile: 6 rows ok
+2025-11-05T08:00:04 ERROR source=legacy: schema mismatch — expected 10 columns, got 8
+2025-11-05T08:00:05 ERROR source=legacy: rows rejected by validator, 0 usable legacy rows this run
+2025-11-06T08:00:01 INFO daily aggregate job finished in 41s, 0 errors on web/mobile
+2025-11-07T08:00:01 INFO cleanup: removed 12 stale temp partitions
+2025-11-08T08:00:01 INFO weekly report job finished in 38s

@@ -1,0 +1,1 @@
+Firmware for a device that controls a heater.

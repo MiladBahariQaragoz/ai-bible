@@ -1,0 +1,15 @@
+From: Dr. Rajesh Kumar <r.kumar@cityhospital.org>
+To: appointments@cityhospital.org
+Subject: Appointment rescheduling - patient Maria Lopez
+Date: Wed, 4 March 2026 17:42:00 +0530
+
+Dear front desk,
+
+Please move the appointment of patient Maria Lopez (DOB 12 June 1987)
+from Tuesday 10 March 2026 at 10:30 to Friday 13 March 2026 at 15:00
+with Dr. Anita Rao. The consultation fee of INR 800 was already paid
+on 1 March 2026.
+
+Regards,
+Dr. Rajesh Kumar
+City Hospital

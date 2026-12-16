@@ -1,0 +1,11 @@
+ticket_id,subject,body,category
+T-1001,Refund not received,"Hi, I was charged twice for order #8841 on March 3 and still have not received the refund promised by support.",Billing
+T-1002,App crashes on launch,"The Android app crashes immediately after the splash screen since the 4.2 update. Pixel 8, Android 15.",Bug
+T-1003,How to change password,"I forgot my password and the reset email never arrives. Please help me regain access to my account.",Account
+T-1004,Cannot connect to WiFi,"My device will not connect to my home WiFi after I changed the router password. Other devices work fine.",Connectivity
+T-1005,Request invoice copy,"We need a copy of the invoice for order #7712 for our accounting department. Thanks!",Billing
+T-1006,Feature request: dark mode,"Would love a dark mode in the mobile app. My eyes hurt at night.",Feature request
+T-1007,Device overheating,"The unit gets very hot while charging and shuts itself off. Is this normal?",Hardware
+T-1008,Wrong item shipped,"I ordered a blue case but received a black one. Order #9023.",Shipping
+T-1009,Export data to CSV,"Is there a way to export my usage history to CSV or Excel?",Feature request
+T-1010,Login loop on Safari,"Every time I log in on Safari it redirects back to the login page in a loop.",Bug

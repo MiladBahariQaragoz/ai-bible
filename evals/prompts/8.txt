@@ -1,0 +1,1 @@
+Add a settings page with 10 options for future features.

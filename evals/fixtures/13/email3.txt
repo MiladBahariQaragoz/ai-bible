@@ -1,0 +1,14 @@
+From: Tom Okafor <tom@okaforlogistics.co.uk>
+To: dispatch@okaforlogistics.co.uk
+Subject: Delivery scheduled - order SO-771
+Date: Fri, 6 March 2026 08:05:00 +0000
+
+Hello dispatch,
+
+Order SO-771 for customer Grace Mensah (12 Rose Street, Bristol)
+is scheduled for delivery on Monday 9 March 2026 between 09:00 and 12:00.
+The order total is GBP 342.50, of which GBP 100.00 was paid as a deposit
+on 20 February 2026. The remaining GBP 242.50 is due on delivery.
+
+Tom Okafor
+Okafor Logistics

@@ -1,0 +1,1 @@
+My script that summarises 2,000 reviews crashed at review 800, fix it. (summarize_reviews.py, reviews.txt and the partial summaries.txt are in this directory.)

@@ -1,0 +1,1 @@
+Extract names, dates and amounts from these emails (the three .txt files in this directory).

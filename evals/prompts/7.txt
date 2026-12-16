@@ -1,0 +1,1 @@
+Write a scraper for product prices on site X.

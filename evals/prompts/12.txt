@@ -1,0 +1,1 @@
+Classify 50,000 support tickets into 8 categories. Here is a sample of the tickets (tickets.csv in this directory) so you can see the shape of the data.

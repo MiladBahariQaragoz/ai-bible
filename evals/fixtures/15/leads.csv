@@ -1,0 +1,11 @@
+lead_id,name,company,region,interest,message
+L-01,Ana Ruiz,MexCal,EMEA,pricing,Wants a quote for 50 seats in Spain.
+L-02,Bob Chen,ShenData,APAC,enterprise security,Needs SOC2 docs before signing.
+L-03,Cara Nkosi,Lagoon Retail,Africa,retail rollout,500 stores, phased rollout question.
+L-04,Dan Miller,Prairie Foods,North America,pricing,Small team, budget-conscious, 10 seats.
+L-05,Elin Berg,Nordvik,EMEA,enterprise security,Asked about SSO and audit logs.
+L-06,Farid Haddad,Oasis Tech,MEA,API integration,Wants to embed our API in their product.
+L-07,Grace Liu,Harbour Logistics,APAC,enterprise security,Compliance-heavy logistics firm.
+L-08,Hugo Silva,Sertao Foods,South America,retail rollout,120 supermarkets, Portuguese speaker preferred.
+L-09,Ivy Patel,Albion Health,Europe,pricing,NHS supplier, procurement process question.
+L-10,Jamal Wright,WindCity Energy,North America,API integration,Energy sector, wants pipeline demo.
