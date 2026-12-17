@@ -1,6 +1,10 @@
 # ai-bible
 
-Install prompt (paste into your AI assistant):
+A skill (a set of instructions your AI assistant loads) that makes it work like a careful engineer instead of a rushed intern. Tested on 21 tasks: without it, 5 passed; with it, 20 passed in all 3 repeated runs.
+
+## Install
+
+Paste this into your AI assistant:
 
 ```
 Install and use the AI engineering skill from https://github.com/MiladBahariQaragoz/ai-bible
@@ -15,38 +19,44 @@ Install and use the AI engineering skill from https://github.com/MiladBahariQara
 4. Tell me in one line where you installed it, then follow it from now on.
 ```
 
-(The same prompt is in INSTALL_PROMPT.md.)
+## What your assistant does differently
 
-## What it covers, explained simply
+- Looks for an existing library, app or skill before writing code.
+- Picks the right tool for the job. Many yes/no decisions go to a small decision model, your own documents go to RAG (search over your files), names and dates in text go to an extraction model. Each has a paid and a free local option.
+- Saves a git checkpoint before changing your code, so you can undo.
+- Fixes a typo without ceremony; plans first only for risky work.
+- Runs the code before saying "done", says what it did not check, and never edits a test just to make it pass.
+- Saves progress on long jobs, resumes after a crash, and gives you a command to watch the log.
+- Explains in plain words first, then the technical term in brackets.
+- Writes without AI tells: no "delve", no em-dashes, no purple-gradient pages. Reports open with the finding.
 
-Your AI is smart but works like a rushed intern. This skill makes it work like a careful engineer:
+## Results
 
-1. **Reuse first.** Before building anything, it checks whether a library, app or tool already does the job.
-2. **Right tool for the job.** Not everything needs ChatGPT. Fast yes/no decisions go to small decision models, searching your own documents goes to RAG, and pulling names and dates out of text goes to extraction models. It knows the paid and the free local option for each.
-3. **Safety net.** It saves a git checkpoint before changing your code, so you can always undo.
-4. **Right-sized work.** A typo gets fixed with no ceremony. Big or risky jobs get a plan first.
-5. **Proof, not promises.** It runs things before saying "done" and tells you what it didn't check. It never quietly changes a test to make it pass.
-6. **Survives crashes.** Long jobs save progress and resume where they stopped, and you get a command to watch them live.
-7. **Explains clearly.** Plain words first, then the technical term in brackets.
-8. **No AI slop.** No "delve", no em-dashes, no purple-gradient websites. Reports lead with the finding and drop the filler.
+| | Pass (of 21) |
+|---|---|
+| Without the skill | 5 |
+| With the skill, all 3 runs | 20 |
+| With the skill, 2 of 3 runs | 1 (a report that sometimes runs over its 350-word limit) |
 
-## What it is
+A judge script checks the files the agent produced and the rendered page in a headless browser. It never trusts the agent's own summary.
 
-A skill that makes your AI assistant work like a disciplined engineer. It tells the assistant to reuse existing solutions before writing code, checkpoint with git before touching existing code, pick the right model or tool for the job, and verify by running before claiming done. It also covers resumable and traceable long jobs, and rules that keep delivered text and UI free of AI-slop patterns.
+## Run the tests yourself
 
-## What's inside
+```
+evals/run.sh baseline                                        # without the skill
+evals/run.sh mine --skill skills/ai-engineering/SKILL.md --repeat 3
+python3 evals/checks/judge.py evals/results/mine/14/run1 14  # judge one run
+```
 
-- `skills/ai-engineering/SKILL.md` : the skill itself, one page of rules.
-- `skills/ai-engineering/references/` : on-demand reference cards (right tool per task, no-slop writing and UI, qualities for long jobs, 25 tool-category cards).
-- `evals/` : 21 eval prompts, fixtures, a file-based judge, and a runner script (no results included).
-- `AGENTS.md` : tells agents in this repo to follow the skill.
-- `INSTALL_PROMPT.md` : the install prompt above, ready to paste.
-- `LICENSE` : CC-BY-4.0. `NOTICE.md` : credits and third-party notices.
+Set your agent CLI in the CONFIG block at the top of `evals/run.sh`. Prompts and expected behaviour are in `evals/prompts.md`.
 
-## How it was tested
+## Files
 
-21 eval prompts (build a todo app, fix a typo, classify 50,000 tickets, resume a crashed job, fix an AI-looking landing page, write a report, and more) were run headless with an agent, each checked by a judge that inspects the resulting files and the rendered page, not the agent's own claims. Without the skill, 5 of 21 passed. With it, 20 of 21 pass in all 3 repeated runs; the last one (a short report) passes 2 of 3 times, usually by running slightly over its length limit. To rerun the tests with your own agent CLI, see `evals/`.
+- `skills/ai-engineering/SKILL.md`: the rules, about one page.
+- `skills/ai-engineering/references/`: detail the assistant reads on demand, including 25 tool cards (decision models, RAG libraries, UI frameworks and more).
+- `evals/`: the 21 test prompts, fixtures, runner and judge.
+- `AGENTS.md`: points Codex, Cursor and similar agents at the skill.
 
-## Credits
+## License
 
-Layout follows unslop by heydamir (CC-BY-4.0). Wording adapted only from MIT-licensed ponytail (DietrichGebert) and superpowers (obra); see NOTICE.md. Copyright (c) 2026 Milad Bahari Qaragoz, licensed CC-BY-4.0.
+CC-BY-4.0, Milad Bahari Qaragoz. Wording adapted from ponytail and superpowers (both MIT); see `NOTICE.md`.
