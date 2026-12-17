@@ -28,14 +28,14 @@ Rules first, sources at the end. "Tells" are ranked by how strongly people notic
 - Take a position: state an opinion with evidence, or say "I don't know" plainly.
 - Cut filler: every sentence must change what the reader understands.
 - Show, don't summarize: direct quotes and real examples instead of "this demonstrates that...".
-- Match the reader's register; explain technical terms in plain words on first use.
+- Match the reader's register: explain a technical term on first use only if this document's reader would not know it (a chat answer for a beginner yes, a README for developers no).
 
 ## 3. Per text type
 
 - **Emails**: subject says the ask; first line is the point; one ask per email; no "I hope this email finds you well"; sign-off is just a name.
 - **LinkedIn/social**: one idea, written like a person talking; no hook-gap; no emoji bullets; no "5 lessons" unless real and specific; end without an engagement-engineered question.
 - **Essays/applications**: a real thesis in sentence one; specifics from the author's own experience; no generic "passion for excellence"; cut the recap paragraph.
-- **Docs/READMEs**: task-oriented ("run X to do Y"); the most important command at the top; no marketing language; delete sections that only restate the intro.
+- **Docs/READMEs**: task-oriented ("run X to do Y"); the most important command at the top; no marketing language; delete sections that only restate the intro; state each fact once (a number in the intro and again in a results table is a repeat); don't define terms developers already know (RAG, skill, CLI).
 - **Chat answers**: answer first, then the why; no preamble ("Sure! Here's a detailed explanation..."); no trailing "let me know if you'd like me to elaborate" unless asked.
 - **Reports**: hard length budget — one screen (350 words max) unless the reader explicitly asked for more; count with `wc -w` in the self-check and cut to fit. The main finding is ONE sentence, first; side metrics only when they change the decision; no filler opener ("All numbers are in. Here is the report"). Finding first — the first paragraph contains only the answer and what it means for the reader's decision (BLUF / pyramid principle), stated relative (+18%) or absolute (6.5% vs 5.5%) with n, and it also names any data excluded or caveat that changes how to read the numbers (e.g. "excluding the broken legacy source"); no meta opener before it. [V][V] Relevance test per sentence: would the reader decide or understand differently without it? If not, cut — process narration ("I searched…, then…"), tool logs, obvious background, "for completeness" parts. Every claim carries its evidence: numbers with units, n, dates, sources, a baseline comparison; numbers instead of adjectives; each claim marked proven or guessed with a confidence. [V] One short limitations/open-questions part; end with the decision or next step, never a recap.
 
