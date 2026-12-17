@@ -1,6 +1,6 @@
 # ai-bible
 
-A skill (a set of instructions your AI assistant loads) that makes it work like a careful engineer instead of a rushed intern. Tested on 21 tasks: without it, 5 passed; with it, 20 passed in all 3 repeated runs.
+A skill that makes your AI assistant work like a careful engineer instead of a rushed intern.
 
 ## Install
 
@@ -22,12 +22,12 @@ Install and use the AI engineering skill from https://github.com/MiladBahariQara
 ## What your assistant does differently
 
 - Looks for an existing library, app or skill before writing code.
-- Picks the right tool for the job. Many yes/no decisions go to a small decision model, your own documents go to RAG (search over your files), names and dates in text go to an extraction model. Each has a paid and a free local option.
+- Picks the right tool instead of a chat LLM for everything: decision models, RAG, extraction models, with a paid and a free local option for each.
 - Saves a git checkpoint before changing your code, so you can undo.
 - Fixes a typo without ceremony; plans first only for risky work.
 - Runs the code before saying "done", says what it did not check, and never edits a test just to make it pass.
 - Saves progress on long jobs, resumes after a crash, and gives you a command to watch the log.
-- Explains in plain words first, then the technical term in brackets.
+- Explains in plain words (ELI18) when you need to understand something.
 - Writes without AI tells: no "delve", no em-dashes, no purple-gradient pages. Reports open with the finding.
 
 ## Results
@@ -36,9 +36,9 @@ Install and use the AI engineering skill from https://github.com/MiladBahariQara
 |---|---|
 | Without the skill | 5 |
 | With the skill, all 3 runs | 20 |
-| With the skill, 2 of 3 runs | 1 (a report that sometimes runs over its 350-word limit) |
+| With the skill, 2 of 3 runs | 1 |
 
-A judge script checks the files the agent produced and the rendered page in a headless browser. It never trusts the agent's own summary.
+Judged on the produced files and rendered pages, not on the agent's own summary.
 
 ## Run the tests yourself
 
@@ -53,7 +53,7 @@ Set your agent CLI in the CONFIG block at the top of `evals/run.sh`. Prompts and
 ## Files
 
 - `skills/ai-engineering/SKILL.md`: the rules, about one page.
-- `skills/ai-engineering/references/`: detail the assistant reads on demand, including 25 tool cards (decision models, RAG libraries, UI frameworks and more).
+- `skills/ai-engineering/references/`: detail the assistant reads on demand, including 25 tool cards.
 - `evals/`: the 21 test prompts, fixtures, runner and judge.
 - `AGENTS.md`: points Codex, Cursor and similar agents at the skill.
 
