@@ -30,16 +30,6 @@ Install and use the AI engineering skill from https://github.com/MiladBahariQara
 - Explains in plain words (ELI18) when you need to understand something.
 - Writes without AI tells: no "delve", no em-dashes, no purple-gradient pages. Reports open with the finding.
 
-## Results
-
-| | Pass (of 21) |
-|---|---|
-| Without the skill | 5 |
-| With the skill, all 3 runs | 20 |
-| With the skill, 2 of 3 runs | 1 |
-
-Judged on the produced files and rendered pages, not on the agent's own summary.
-
 ## Run the tests yourself
 
 ```
